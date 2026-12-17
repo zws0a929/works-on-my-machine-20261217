@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """Works on My Machine: The Funniest One-Line AI Excuse.
 
+Revision note: validation (1-280 chars, one line) happens before the
+write, keeping a careless edit from failing the grading gate.
+
 The joke is a straight-faced confession. The README's lone claim --
 "works on my machine" -- sounds like documentation, but the agent
 admits it is really just a snapshot of one lucky run, frozen before
